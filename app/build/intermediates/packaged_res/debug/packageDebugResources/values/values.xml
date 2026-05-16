@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="border_light">#D9E2EC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="deep_blue">#0D47A1</color>
+    <color name="ic_launcher_background">#157EC0</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="page_bg">#F4F6F8</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="text_primary">#1F2933</color>
+    <color name="text_secondary">#697386</color>
+    <color name="trust_blue">#1565C0</color>
+    <color name="warm_amber">#FF8F00</color>
+    <string name="app_name">Kaushalya Karnataka</string>
+    <string name="gcm_defaultSenderId" translatable="false">757145129350</string>
+    <string name="google_api_key" translatable="false">AIzaSyAIJNII5F8Gq6JAq-3m08jQP003p0VlLn4</string>
+    <string name="google_app_id" translatable="false">1:757145129350:android:728fafc2253e99c65edc07</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAIJNII5F8Gq6JAq-3m08jQP003p0VlLn4</string>
+    <string name="google_storage_bucket" translatable="false">kaushalyakarnataka-27eea.firebasestorage.app</string>
+    <string name="project_id" translatable="false">kaushalyakarnataka-27eea</string>
+    <string name="tagline">Your Skills, Your Identity</string>
+    <style name="Theme.KaushalyaKarnataka" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/trust_blue</item>
+        <item name="colorPrimaryVariant">@color/deep_blue</item>
+        <item name="colorSecondary">@color/warm_amber</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

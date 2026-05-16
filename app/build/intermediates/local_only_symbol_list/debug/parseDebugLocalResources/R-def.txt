@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color border_light
+color card_bg
+color deep_blue
+color ic_launcher_background
+color input_bg
+color page_bg
+color success_green
+color text_primary
+color text_secondary
+color trust_blue
+color warm_amber
+drawable card_bg
+drawable gradient_splash
+drawable ic_launcher_foreground
+drawable input_bg
+id root
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string project_id
+string tagline
+style Theme.KaushalyaKarnataka

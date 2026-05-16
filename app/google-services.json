@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757145129350",
+    "project_id": "kaushalyakarnataka-27eea",
+    "storage_bucket": "kaushalyakarnataka-27eea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757145129350:android:728fafc2253e99c65edc07",
+        "android_client_info": {
+          "package_name": "com.kaushalyakarnataka.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIJNII5F8Gq6JAq-3m08jQP003p0VlLn4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
